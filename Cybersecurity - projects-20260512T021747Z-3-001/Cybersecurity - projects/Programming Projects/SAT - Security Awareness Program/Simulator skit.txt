@@ -1,0 +1,16 @@
+1) Dave's Convenience
+
+Caption: Dave's Convenience
+
+
+Scene 1:
+Its 10am, and an email with the source imitating someone a pop company that your company orders from,
+the email says something like Hi there, can you open this attachment
+(the attachment is a spreadsheet that requires the employee to enter in the stores email, and password of which they were assigned)
+What do you do?
+A, b, c, d
+
+
+
+
+
